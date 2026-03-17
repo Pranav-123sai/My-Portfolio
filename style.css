@@ -1,0 +1,307 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'cooper Black',sans-serif;
+}
+
+body{
+background:black;
+color:white;
+}
+
+/* HEADER */
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 100px;
+position: fixed;
+width: 100%;
+background: rgba(0, 0, 0, 0.4);
+backdrop-filter: blur(15px);
+border-bottom: 1px solid rgba(168,85,247,0.2);
+z-index: 1000;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+
+/* 3D underline animation */
+nav a::after {
+content: "";
+position: absolute;
+left: 0;
+bottom: -5px;
+width: 0%;
+height: 2px;
+background: #a855f7;
+transition: 0.4s;
+}
+}
+
+nav a:hover{
+color:#a855f7;
+}
+
+/* HOME */
+
+body{
+background:url(bg.jpg);
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+color:white;
+}
+
+.home-content{
+max-width:600px;
+margin-top:15px;
+line-height:1.6
+}
+
+.home h1{
+font-size:60px;
+}
+
+.home h3{
+color:#a855f7;
+margin:10px 0;
+}
+@keyframes float {
+0% { transform: translateY(0px); }
+50% { transform: translateY(-15px); }
+100% { transform: translateY(0px); }
+}
+
+/* PROFILE IMAGE */
+
+.profile img{
+width:300px;
+border-radius:50%;
+border:5px solid #a855f7;
+
+box-shadow:0 0 40px #a855f7;
+
+transition:0.5s;
+}
+
+.profile img:hover{
+transform:rotateY(20deg) scale(1.05);
+}
+
+/* BUTTON */
+
+.btn{
+background:#a855f7;
+padding:12px 25px;
+text-decoration:none;
+color:rgb(208, 204, 204);
+border-radius:6px;
+display:inline-block;
+margin-top:20px;
+}
+
+.btn:hover{
+background:#9333ea;
+}
+
+/* SOCIAL */
+
+.social i{
+font-size:22px;
+margin-right:20px;
+margin-top:20px;
+transition:0.3s;
+}
+
+.social i:hover{
+color:#a855f7;
+transform:scale(1.2);
+}
+
+/* SECTIONS */
+
+section{
+padding:120px 100px;
+}
+
+.title{
+font-size:40px;
+color:#a855f7;
+margin-bottom:30px;
+}
+
+/* SKILLS */
+
+.skill{
+margin-bottom:20px;
+}
+
+.bar{
+height:8px;
+background:#333;
+border-radius:10px;
+}
+
+.bar span{
+display:block;
+height:100%;
+background:#a855f7;
+}
+
+/* PROJECTS */
+
+.projects{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:#111;
+padding:25px;
+width:300px;
+border-radius:10px;
+
+transform-style:preserve-3d;
+transition:0.4s;
+}
+
+.card:hover{
+transform:rotateY(10deg) translateY(-10px);
+box-shadow:0 10px 40px rgba(168,85,247,0.5);
+}
+
+/* CONTACT */
+
+form{
+display:flex;
+flex-direction:column;
+max-width:400px;
+}
+
+input,textarea{
+margin-bottom:15px;
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+.logo-section{
+display:flex;
+flex-direction:column;
+}
+
+.contact-info{
+font-size:14px;
+color:#ccc;
+margin-top:3px;
+
+}
+
+.contact-info i{
+margin: right 6px;
+color:#a855f7;
+}
+
+#about{
+padding:120px 100px;
+display:flex;
+line-height:1.8;
+flex-direction:column;
+align-items:center;
+text-align:center;
+}
+/* EDUCATION 3D TIMELINE */
+
+.edu-timeline{
+display:flex;
+justify-content:flex-start;
+gap:40px;
+margin-top:50px;
+flex-wrap:wrap;
+perspective:1200px;
+}
+
+.edu-box{
+width:380px;
+padding:30px;
+background:#111;
+border-radius:15px;
+position:relative;
+transition:0.5s;
+transform-style:preserve-3d;
+border:1px solid rgba(168,85,247,0.3);
+}
+
+/* glowing border */
+
+.edu-box::before{
+content:"";
+position:absolute;
+top:-2px;
+left:-2px;
+right:-2px;
+bottom:-2px;
+background:linear-gradient(45deg,#9333ea,#a855f7,#c084fc);
+border-radius:15px;
+z-index:-1;
+opacity:0;
+transition:0.5s;
+}
+
+/* hover effect */
+
+.edu-box:hover{
+transform:rotateY(15deg) translateY(-10px) scale(1.05);
+box-shadow:0 25px 60px rgba(129, 104, 152, 0.6);
+}
+
+.edu-box:hover::before{
+opacity:1;
+}
+
+/* text styling */
+
+.edu-box h3{
+color:#a855f7;
+margin-bottom:10px;
+}
+
+.edu-box span{
+display:block;
+margin:14px 0;
+color:#ccc;
+font-size:20px;
+}
+
+.edu-box p{
+line-height:1.6;
+color:#ddd;
+}
+
+button {
+width: 100%;
+padding: 12px;
+font-size: 16px;
+border: none;
+border-radius: 8px;
+background: linear-gradient(90deg, #a855f7, #9333ea);
+color: white;
+cursor: pointer;
+}
